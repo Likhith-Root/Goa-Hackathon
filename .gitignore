@@ -1,0 +1,42 @@
+# Python / Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Data & Models
+data/raw/
+data/processed/
+data/index/
+*.parquet
+*.faiss
+*.pkl
+.cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Auto-added by upload script
+node_modules/
+*.db
+.next/
+dist/
+build/
+*.tsbuildinfo
+*.zip
+*.exe
+chrome-temp/
+
+.env
+
+.env
